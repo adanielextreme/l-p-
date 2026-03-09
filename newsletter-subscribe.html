@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Subscribe to Our Newsletter</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Nunito:wght@400;600&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: #1a1a1a;
+      font-family: 'Nunito', sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+    }
+
+    .newsletter-section {
+      background: #1e1e1e;
+      width: 100%;
+      max-width: 1100px;
+      min-height: 220px;
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 50px 70px 50px 60px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .newsletter-content {
+      flex: 1;
+      max-width: 520px;
+    }
+
+    .newsletter-content h2 {
+      font-family: 'Bangers', cursive;
+      font-size: 2.2rem;
+      letter-spacing: 2px;
+      color: #ffffff;
+      text-transform: uppercase;
+      line-height: 1.1;
+      margin-bottom: 10px;
+    }
+
+    .orange-line {
+      width: 70px;
+      height: 3px;
+      background: #d4700a;
+      margin-bottom: 18px;
+    }
+
+    .newsletter-content p {
+      font-size: 0.95rem;
+      color: #cccccc;
+      font-weight: 400;
+      line-height: 1.6;
+      margin-bottom: 28px;
+    }
+
+    .subscribe-form {
+      display: flex;
+      align-items: center;
+      gap: 0;
+    }
+
+    .subscribe-form input[type="email"] {
+      background: #111111;
+      border: 1.5px solid #444;
+      color: #aaa;
+      font-family: 'Nunito', sans-serif;
+      font-size: 0.9rem;
+      padding: 14px 18px;
+      width: 280px;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    .subscribe-form input[type="email"]::placeholder {
+      color: #666;
+    }
+
+    .subscribe-form input[type="email"]:focus {
+      border-color: #d4700a;
+    }
+
+    .subscribe-form button {
+      background: #d4700a;
+      color: #fff;
+      font-family: 'Nunito', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      border: none;
+      padding: 14px 28px;
+      cursor: pointer;
+      transition: background 0.2s, transform 0.1s;
+      white-space: nowrap;
+    }
+
+    .subscribe-form button:hover {
+      background: #e07e1a;
+    }
+
+    .subscribe-form button:active {
+      transform: scale(0.97);
+    }
+
+    .superhero-img {
+      width: 230px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      position: relative;
+      bottom: -10px;
+    }
+
+    .superhero-img img {
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+      filter: drop-shadow(0 8px 24px rgba(0,0,0,0.5));
+    }
+
+    /* Fallback superhero SVG placeholder if no image */
+    .hero-placeholder {
+      width: 200px;
+      height: 260px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    @media (max-width: 768px) {
+      .newsletter-section {
+        flex-direction: column;
+        padding: 40px 30px;
+        text-align: center;
+      }
+      .orange-line { margin: 0 auto 18px; }
+      .subscribe-form { flex-direction: column; }
+      .subscribe-form input[type="email"] { width: 100%; }
+      .superhero-img { margin-top: 30px; }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="newsletter-section">
+    <div class="newsletter-content">
+      <h2>Subscribe to our Newsletter</h2>
+      <div class="orange-line"></div>
+      <p>Be the first to know about new collections and exclusive offers</p>
+      <div class="subscribe-form">
+        <input type="email" placeholder="Your email address" />
+        <button type="button">Subscribe</button>
+      </div>
+    </div>
+
+    <div class="superhero-img">
+      <!--
+        Replace the SVG below with your actual superhero image:
+        <img src="superhero.png" alt="Superhero giving thumbs up" />
+      -->
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 280" width="200" height="280">
+        <!-- Body -->
+        <ellipse cx="100" cy="190" rx="45" ry="65" fill="#5a9e2f"/>
+        <!-- Chest shield -->
+        <ellipse cx="100" cy="180" rx="22" ry="28" fill="#c8e88a" opacity="0.6"/>
+        <!-- Head -->
+        <circle cx="100" cy="90" r="38" fill="#f5c5a3"/>
+        <!-- Hair -->
+        <ellipse cx="100" cy="60" rx="36" ry="18" fill="#5a3a1a"/>
+        <rect x="64" y="58" width="72" height="14" rx="7" fill="#5a3a1a"/>
+        <!-- Eyes -->
+        <circle cx="88" cy="88" r="5" fill="white"/>
+        <circle cx="112" cy="88" r="5" fill="white"/>
+        <circle cx="89" cy="89" r="2.5" fill="#2a6aad"/>
+        <circle cx="113" cy="89" r="2.5" fill="#2a6aad"/>
+        <!-- Smile -->
+        <path d="M88 102 Q100 114 112 102" stroke="#c0705a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+        <!-- Left arm (raised thumbs up) -->
+        <rect x="30" y="130" width="22" height="55" rx="11" fill="#5a9e2f" transform="rotate(-25 41 157)"/>
+        <circle cx="22" cy="148" r="16" fill="#4a8f25"/>
+        <!-- Thumb up on fist -->
+        <rect x="14" y="132" width="12" height="22" rx="6" fill="#f5c5a3"/>
+        <!-- Right arm -->
+        <rect x="148" y="130" width="22" height="55" rx="11" fill="#5a9e2f" transform="rotate(15 159 157)"/>
+        <!-- Legs -->
+        <rect x="75" y="245" width="22" height="32" rx="8" fill="#4a8f25"/>
+        <rect x="103" y="245" width="22" height="32" rx="8" fill="#4a8f25"/>
+        <!-- Cape -->
+        <path d="M55 160 Q40 230 60 270 Q80 240 100 255 Q120 240 140 270 Q160 230 145 160 Z" fill="#3a7a1a" opacity="0.8"/>
+      </svg>
+    </div>
+  </section>
+
+</body>
+</html>
